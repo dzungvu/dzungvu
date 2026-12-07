@@ -1,55 +1,44 @@
-## Welcome to My Github 👋
+<div align="center">
 
-#### I'm Dũng Vũ - Mobile Developer
-- 💻 I’m currently working at [FPT Play][website] as Team lead of Andoird Mobile Team
-- 💼 My Portfolio: [Dzung-vu](https://dzungvu.github.io/)
-- 📔 My Blogs: [Medium](https://dzungvu.medium.com/)
-- 🏋 My Practice Coding: [Hackerrank][hackerrank]
+# Hi, I'm Dũng Vũ 👋
+### Mobile Engineering Team Lead | Android Developer
 
-### Connect with me:
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://dzungvu.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dzungvucs/)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://dzungvu.medium.com/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dzungvucs@gmail.com)
 
-[<img align="left" alt="dzungvuProfile | LinkedIn" width="36px" src="https://content.linkedin.com/content/dam/me/business/en-us/amp/brand-site/v2/bg/LI-Bug.svg.original.svg" />][linkedin]
-[<img align="left" alt="dzungvuProfile | Instagram" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/1200px-Instagram_logo_2016.svg.png" />][instagram]
-[<img align="left" alt="dzungvuProfile | Facebook" width="36px" src="https://cdn.icon-icons.com/icons2/2108/PNG/512/facebook_icon_130940.png" />][facebook]
+</div>
 
-<br />
+---
 
-### Languages and Tools:
+### 👨‍💻 About Me
 
-<img align="left" alt="Kotlin" width="26px" src="https://cdn.worldvectorlogo.com/logos/kotlin-1.svg" />
+- 🚀 Currently leading the **Android Mobile Team** at [**FPT Play**](https://fptplay.vn/), focusing on building scalable and high-performance mobile experiences.
+- ✍️ Sharing technical insights and engineering thoughts on [**Medium**](https://dzungvu.medium.com/).
+- 💼 Explore my featured work and background on my [**Portfolio**](https://dzungvu.github.io/).
+- 🧩 Sharpening problem-solving skills on [**HackerRank**](https://www.hackerrank.com/thedung2709).
 
-<img align="left" alt="Flutter" width="26px" src="https://cdn.iconscout.com/icon/free/png-512/flutter-2038877-1720090.png" />
+---
 
-<img align="left" alt="Java" width="26px" src="https://upload.wikimedia.org/wikipedia/en/thumb/3/30/Java_programming_language_logo.svg/283px-Java_programming_language_logo.svg.png" />
+### 🛠️ Tech Stack & Tools
 
-<img align="left" alt="Python" width="26px" src="https://cdn3.iconfinder.com/data/icons/logos-and-brands-adobe/512/267_Python-512.png" />
+**Languages & Frameworks**
 
-<img align="left" alt="MySql" width="26px" src="https://www.mysql.com/common/logos/logo-mysql-170x115.png" />
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<img align="left" alt="Android Studio" width="26px" src="https://i.pinimg.com/originals/4e/74/7c/4e747c82368d9681b75d54f56319dae7.png" />
+**IDEs & Development Tools**
 
-<img align="left" alt="Visual Studio Code" width="26px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/128px-Visual_Studio_Code_1.35_icon.svg.png" />
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
 
-<img align="left" alt="XCode" width="26px" src="https://developer.apple.com/assets/elements/icons/xcode-12/xcode-12-96x96.png" />
+---
 
-<br />
-<br />
-<br />
-
-
-<!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dzungvu&theme=github_dark&layout=compact)](https://github.com/dzungvu?tab=repositories) -->
-
-[![Dzungvu's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=dzungvu&count_private=true&show_icons=true&theme=github_dark)](https://github.com/dzungvu?tab=repositories)
-<br />
-<!-- ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=dzungvu) -->
-
-
-[website]: https://fptplay.vn/
-[youtube]: https://www.youtube.com/channel/UCMPcT_LClgMLIjtCzyjIu9g/videos?view_as=subscriber
-[instagram]: https://instagram.com/thedungit.cs
-[linkedin]: https://www.linkedin.com/in/dzungvucs/
-[facebook]: https://www.facebook.com/thedungit.cs/
-[gmail]: mailto://dzungvucs@gmail.com
-[hackerrank]:https://www.hackerrank.com/thedung2709
-
-<!-- More option for custom readme - visit https://github.com/anuraghazra/github-readme-stats -->
+<div align="center">
+  <sub>Also connect with me on <a href="https://www.facebook.com/thedungit.cs/">Facebook</a> & <a href="https://instagram.com/thedungit.cs">Instagram</a></sub>
+</div>
